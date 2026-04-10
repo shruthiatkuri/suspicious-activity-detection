@@ -1,0 +1,8 @@
+# Python cache (VS Code and Python create these automatically)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
